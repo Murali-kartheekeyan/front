@@ -1,0 +1,229 @@
+/* Global styles matching the design system */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  font-family: Inter, -apple-system, Roboto, Helvetica, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color-scheme: light;
+  color: #000;
+  background-color: #FFF;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: Inter, -apple-system, Roboto, Helvetica, sans-serif;
+}
+
+button {
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+  transition: all 0.25s ease;
+}
+
+button:hover {
+  transform: translateY(-1px);
+}
+
+button:focus,
+button:focus-visible {
+  outline: 2px solid #4F46E5;
+  outline-offset: 2px;
+}
+
+/* Design system utility classes */
+.gradient-primary {
+  background: linear-gradient(90deg, #7C3AED 100%, #4F46E5 0%);
+}
+
+.gradient-background {
+  background: linear-gradient(90deg, #F1F5F9 100%, #F8FAFC 0%);
+}
+
+.primary-button {
+  background: linear-gradient(90deg, #7C3AED 100%, #4F46E5 0%);
+  color: #FFF;
+  font-weight: 600;
+  border-radius: 8px;
+  padding: 16px 24px;
+  font-size: 18px;
+  line-height: 28px;
+  text-align: center;
+  border: none;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.primary-button:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+.secondary-button {
+  background: #4F46E5;
+  color: #FFF;
+  font-weight: 500;
+  border-radius: 8px;
+  padding: 12px 20px;
+  font-size: 16px;
+  line-height: 24px;
+  text-align: center;
+  border: none;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.secondary-button:hover {
+  background: #3F3AE5;
+  transform: translateY(-1px);
+}
+
+.pill-badge {
+  border-radius: 27730900px;
+  background: #4F46E5;
+  color: #FFF;
+  padding: 8px 16px;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  text-align: center;
+  display: inline-block;
+}
+
+.card {
+  border-radius: 12px;
+  border: 0.826px solid #000;
+  background: #FFF;
+  box-shadow: 0 4px 6px 0 rgba(0, 0, 0, 0.10), 0 10px 15px 0 rgba(0, 0, 0, 0.10);
+}
+
+.section-spacing {
+  padding: 80px 0;
+}
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Typography */
+.heading-1 {
+  font-size: 60px;
+  font-weight: 700;
+  line-height: 75px;
+  color: #000;
+}
+
+.heading-2 {
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 40px;
+  color: #000;
+}
+
+.heading-3 {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 32px;
+  color: #000;
+}
+
+.body-large {
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 32.5px;
+  color: #000;
+}
+
+.body-regular {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  color: #000;
+}
+
+.body-small {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+  color: #000;
+}
+
+/* Form styles */
+.form-input {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid #D1D5DB;
+  border-radius: 8px;
+  font-size: 16px;
+  line-height: 24px;
+  font-family: Inter, -apple-system, Roboto, Helvetica, sans-serif;
+  transition: border-color 0.25s ease;
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: #4F46E5;
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.1);
+}
+
+.form-label {
+  display: block;
+  font-size: 14px;
+  font-weight: 500;
+  color: #374151;
+  margin-bottom: 6px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .heading-1 {
+    font-size: 36px;
+    line-height: 44px;
+  }
+
+  .heading-2 {
+    font-size: 28px;
+    line-height: 36px;
+  }
+
+  .container {
+    padding: 0 16px;
+  }
+
+  .section-spacing {
+    padding: 60px 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .heading-1 {
+    font-size: 28px;
+    line-height: 36px;
+  }
+
+  .heading-2 {
+    font-size: 24px;
+    line-height: 32px;
+  }
+
+  .section-spacing {
+    padding: 40px 0;
+  }
+}
